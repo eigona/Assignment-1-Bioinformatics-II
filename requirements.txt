@@ -1,0 +1,7 @@
+streamlit>=1.36
+pandas
+requests
+networkx>=3.0
+scipy
+altair
+biopython

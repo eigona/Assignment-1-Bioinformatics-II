@@ -1,0 +1,11 @@
+{
+ "retrieved": "2026-12-10",
+ "url": "https://rest.uniprot.org/uniprotkb/search",
+ "params": {
+  "query": "(gene_exact:\"CDKN1A\") AND (reviewed:true) AND (organism_id:9606 OR organism_id:10090 OR organism_id:10116 OR organism_id:9913 OR organism_id:9031 OR organism_id:8355 OR organism_id:7955 OR organism_id:7227)",
+  "fields": "accession,id,gene_primary,organism_id,length,sequence",
+  "format": "tsv",
+  "size": 500
+ },
+ "body": "Entry\tEntry Name\tGene Names (primary)\tOrganism (ID)\tLength\tSequence\nP38936\tCDN1A_HUMAN\tCDKN1A\t9606\t164\tMSEPAGDVRQNPCGSKACRRLFGPVDSEQLSRDCDALMAGCIQEARERWNFDFVTETPLEGDFAWERVRGLGLPKLYLPTGPRRGRDELGGGRRPGTSPALLQGTAEEDHVDLSLSCTLVPRSGEQAEGSPGGPGDSQGRKRRQTSMTDFYHSKRRLIFSKRKP\nP39689\tCDN1A_MOUSE\tCdkn1a\t10090\t159\tMSNPGDVRPVPHRSKVCRCLFGPVDSEQLRRDCDALMAGCLQEARERWNFDFVTETPLEGNFVWERVRSLGLPKVYLSPGSRSRDDLGGDKRPSTSSALLQGPAPEDHVALSLSCTLVSERPEDSPGGPGTSQGRKRRQTSLTDFYHSKRRLVFCKRKP\n"
+}
