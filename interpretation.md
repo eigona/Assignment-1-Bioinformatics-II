@@ -1,5 +1,2 @@
-TODO: replace this whole file with your own answer (at most 200 words), written AFTER you see your real results in the Analysis tab.
-
-Cover:
-1. The answer: are well-connected proteins more conserved in this network? Quote the Spearman rho and p-value of the measures.
-2. Two reasons the result may not hold in general.
+No, well-connected proteins are not significantly more conserved in this CASP3 network.
+Across all five centrality measures, the Spearman rank correlations with conservation are very weak positive and statistically non-significant ($n = 21$): Degree ($\rho = 0.097, p = 0.6748$), Betweenness ($\rho = 0.052, p = 0.8228$), Closeness ($\rho = 0.097, p = 0.6748$), Eigenvector ($\rho = 0.010, p = 0.9643$), and PageRank ($\rho = 0.122, p = 0.5981$), with 0 of 5 measures reaching significance at $p < 0.05$.   This result may not hold in general for two main reasons:Network ascertainment bias: Building a small 21-node ego-network around a single seed protein (CASP3) cuts off the outer connections of partner proteins, distorting centrality scores like Betweenness and Closeness.   Small sample size and filtering limits: Analyzing only 21 proteins capped at 1,000 residues across 8 species gives low statistical power and excludes large, multi-domain hub proteins that may follow different evolutionary patterns.   
