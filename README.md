@@ -1,6 +1,6 @@
 # Assignment-1-Bioinformatics-II
 
-An interactive multipage bioinformatics web application built with **Streamlit** for **SECB3103 (Bioinformatics II)**. This repository integrates coursework from Lab 1 through Assignment 1 into a single unified dashboard.
+An interactive multipage bioinformatics web application built with **Streamlit** for **SECB3103 (Bioinformatics II)**. This repository integrates coursework from Lab 1 through the Sequence Matching lab into a single unified dashboard.
 
 ---
 
@@ -19,6 +19,11 @@ Investigates whether proteins with higher network centrality in human protein–
 * **Network & Centrality Analysis (Task 3):** Builds the 21-protein interaction subnetwork with **NetworkX** and computes **Degree, Betweenness, Closeness, Eigenvector, and PageRank** centralities.
 * **Interactive Visualization & Statistical Analysis (Task 5):** Displays the PPI table, network graph, centrality rankings, per-column MSA conservation profiles, scatter plots, and **Spearman rank correlation** across all five centrality metrics.
 
+### 4. Lab — Sequence Matching
+* **Genome:** downloads a genome from NCBI by accession and shows its description, length and GC content.
+* **Matching:** matches uploaded FASTQ reads on both strands with a naive or Boyer–Moore (bad character rule) algorithm written from scratch, with timings and a view of each read under the genome.
+* **Report:** match counts and percentages, execution times and a per-read CSV download.
+
 ---
 
 ## 📁 Repository Structure
@@ -29,6 +34,8 @@ Assignment-1-Bioinformatics-II/
 │   ├── app.py                   # Main multipage Streamlit entry point
 │   ├── pmf_engine.py            # Lab 1 PMF digestion & matching engine
 │   ├── alignment_engine.py      # Lab 2 & custom pairwise alignment logic
+│   ├── matching_engine.py       # Sequence Matching: naive, Boyer–Moore, FASTQ parsing
+│   ├── matching_page.py         # Sequence Matching page (Genome, Matching, Report tabs)
 │   ├── amino_acid_masses.csv    # Monoisotopic/average residue mass reference
 │   ├── candidates.fasta         # Candidate protein sequences for Lab 1
 │   ├── requirements.txt         # Python dependencies
@@ -54,7 +61,7 @@ pip install -r pmf_app/requirements.txt
 ```
 *(Or install core packages directly:)*
 ```bash
-pip install streamlit pandas numpy requests networkx scipy matplotlib
+pip install streamlit pandas numpy requests networkx scipy matplotlib altair biopython
 ```
 
 ### 3. Run the Streamlit App
@@ -62,7 +69,7 @@ From the repository root folder, launch the app:
 ```bash
 streamlit run pmf_app/app.py
 ```
-Use the **SECB3103** sidebar menu on the left to switch between **Lab 1**, **Lab 2**, and **Assignment 1**.
+Use the **SECB3103** sidebar menu on the left to switch between **Lab 1 & Lab 2**, **PMF Protein Identification**, **Assignment 1** and **Sequence Matching**. Sequence Matching needs an internet connection to download genomes from NCBI.
 
 ---
 
@@ -70,7 +77,7 @@ Use the **SECB3103** sidebar menu on the left to switch between **Lab 1**, **Lab
 * **Frontend & App Framework:** Streamlit
 * **Data Handling & Statistics:** Pandas, NumPy, SciPy
 * **Network Analysis & Visualization:** NetworkX, Matplotlib
-* **APIs:** STRING REST API (v12), UniProtKB REST API
+* **APIs:** STRING REST API (v12), UniProtKB REST API, NCBI E-utilities
 
 ---
 
