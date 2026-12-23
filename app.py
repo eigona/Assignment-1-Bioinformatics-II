@@ -250,7 +250,7 @@ with st.sidebar:
         "Lab 1 & Lab 2",
         "PMF Protein Identification",
         "Assignment 1 · Conservation vs Connectivity",
-        "Sequence Matching",          # <-- ADD THIS
+        "Lab 3: Sequence Matching",          # <-- ADD THIS
     ])
     st.divider()
 
