@@ -260,7 +260,9 @@ if page == "PMF Protein Identification":
 elif page.startswith("Assignment 1"):
     render_conservation_page()
     st.stop()
-
+elif page == "Sequence Matching":
+    render_matching_page()
+    st.stop()
 
 # ==========================================
 # LAB 1 SECTION: Retrieval & Basic Analysis
