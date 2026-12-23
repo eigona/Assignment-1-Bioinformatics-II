@@ -19,7 +19,7 @@ Investigates whether proteins with higher network centrality in human protein–
 * **Network & Centrality Analysis (Task 3):** Builds the 21-protein interaction subnetwork with **NetworkX** and computes **Degree, Betweenness, Closeness, Eigenvector, and PageRank** centralities.
 * **Interactive Visualization & Statistical Analysis (Task 5):** Displays the PPI table, network graph, centrality rankings, per-column MSA conservation profiles, scatter plots, and **Spearman rank correlation** across all five centrality metrics.
 
-### 4. Lab — Sequence Matching
+### 4. Lab 3 — Sequence Matching
 * **Genome:** downloads a genome from NCBI by accession and shows its description, length and GC content.
 * **Matching:** matches uploaded FASTQ reads on both strands with a naive or Boyer–Moore (bad character rule) algorithm written from scratch, with timings and a view of each read under the genome.
 * **Report:** match counts and percentages, execution times and a per-read CSV download.
