@@ -2,8 +2,8 @@ import pandas as pd
 import streamlit as st
 from Bio import Entrez, SeqIO
 from Bio.SeqUtils.ProtParam import ProteinAnalysis
-
 from alignment_engine import global_alignment, local_alignment
+from matching_page import render_matching_page
 
 # ==========================================
 # ADDED FROM 2ND CODE: imports for the PMF page and Assignment 1
@@ -250,6 +250,7 @@ with st.sidebar:
         "Lab 1 & Lab 2",
         "PMF Protein Identification",
         "Assignment 1 · Conservation vs Connectivity",
+        "Sequence Matching",          # <-- ADD THIS
     ])
     st.divider()
 
@@ -259,7 +260,9 @@ if page == "PMF Protein Identification":
 elif page.startswith("Assignment 1"):
     render_conservation_page()
     st.stop()
-
+elif page == "Sequence Matching":     # <-- ADD
+    render_matching_page()            # <-- ADD
+    st.stop()                         # <-- ADD
 
 # ==========================================
 # LAB 1 SECTION: Retrieval & Basic Analysis
